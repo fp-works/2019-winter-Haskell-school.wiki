@@ -1,1 +1,1 @@
-![Have you done your home work?](https://images.app.goo.gl/R3d7kdhSJ1Si1iP18)
+Actions are more important than words.
