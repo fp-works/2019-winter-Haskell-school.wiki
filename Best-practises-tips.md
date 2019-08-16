@@ -20,3 +20,10 @@ Week 1
 
 Week 2
 * [Maybe folding with pattern match is a better choice here to avoid partial function](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314108755)
+
+* [`do` notation vs applicative style](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313351878)
+
+* [`pure` instead of `return`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313364685)
+
+* [`x >>= pure` is the same as `x`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313366820)
+
