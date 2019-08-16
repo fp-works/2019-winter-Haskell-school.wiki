@@ -1,5 +1,6 @@
 
 ## Tips you can improve your Haskell program
+note: Tips marked Advanced means they are way out of the scope of the week they are in.
 
 Week 1
 * [In haskell, if we don't name the variable in pattern matching, we tend to use (x : xs) as a convention.](https://github.com/fp-works/2019-winter-Haskell-school/pull/21#discussion_r314491007)
@@ -21,11 +22,11 @@ Week 1
 Week 2
 * [Maybe folding with pattern match is a better choice here to avoid partial function](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314108755)
 
-* [`do` notation vs applicative style](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313351878)
+* [`do` notation vs applicative style `Advanced`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313351878)
 
-* [`pure` instead of `return`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313364685)
+* [`pure` instead of `return` `Advanced`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313364685)
 
-* [`x >>= pure` is the same as `x`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313366820)
+* [`x >>= pure` is the same as `x` `Advanced`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313366820)
 
 * [partial functions](https://github.com/fp-works/2019-winter-Haskell-school/pull/17#discussion_r313402002)
 
@@ -33,4 +34,4 @@ Week 2
 
 * [align list in multiple lines](https://github.com/fp-works/2019-winter-Haskell-school/pull/22#discussion_r314706510)
 
-* [view patterns](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314121737)
+* [view patterns `Advanced`](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314121737)
