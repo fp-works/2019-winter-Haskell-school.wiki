@@ -16,5 +16,7 @@ Week 1
 
 * [function application, function composition `(.)` and brackets](https://github.com/fp-works/2019-winter-Haskell-school/pull/7#discussion_r312691424)
 
+* [`(.)` and `$`](https://github.com/fp-works/2019-winter-Haskell-school/pull/10#discussion_r312691706)
+
 Week 2
 * [Maybe folding with pattern match is a better choice here to avoid partial function](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314108755)
