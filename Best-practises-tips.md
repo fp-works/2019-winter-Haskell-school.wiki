@@ -8,5 +8,7 @@ Week 1
 
 * [-1 and (-1)](https://github.com/fp-works/2019-winter-Haskell-school/pull/3#discussion_r312295178)
 
+* [do we mix test with code?](https://github.com/fp-works/2019-winter-Haskell-school/pull/4#discussion_r312428361)
+
 Week 2
 * [Maybe folding with pattern match is a better choice here to avoid partial function](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314108755)
