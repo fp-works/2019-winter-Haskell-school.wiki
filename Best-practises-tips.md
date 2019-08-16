@@ -27,3 +27,6 @@ Week 2
 
 * [`x >>= pure` is the same as `x`](https://github.com/fp-works/2019-winter-Haskell-school/pull/16#discussion_r313366820)
 
+*[partial functions](https://github.com/fp-works/2019-winter-Haskell-school/pull/17#discussion_r313402002)
+
+*[align `if else then`](https://github.com/fp-works/2019-winter-Haskell-school/pull/19#discussion_r314172119)
