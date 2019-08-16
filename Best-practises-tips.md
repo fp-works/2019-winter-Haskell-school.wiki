@@ -32,3 +32,5 @@ Week 2
 * [align `if else then`](https://github.com/fp-works/2019-winter-Haskell-school/pull/19#discussion_r314172119)
 
 * [align list in multiple lines](https://github.com/fp-works/2019-winter-Haskell-school/pull/22#discussion_r314706510)
+
+* [view patterns](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314121737)
