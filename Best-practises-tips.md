@@ -1,6 +1,6 @@
 
 ## Tips you can improve your Haskell program
-note: Tips marked (Advanced) means they are way out of the scope of the week they are in.
+note: Tips marked (Advanced) means they are way out of the scope of the week they are in. You are encouraged to understand them (since they are probably how Haskell is done in a production environment), but don't stress if you can not. You can always come back to them.
 
 Week 1
 * [In haskell, if we don't name the variable in pattern matching, we tend to use (x : xs) as a convention.](https://github.com/fp-works/2019-winter-Haskell-school/pull/21#discussion_r314491007)
