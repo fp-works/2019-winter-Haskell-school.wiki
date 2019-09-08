@@ -37,4 +37,4 @@ note: Tips marked (Advanced) means they are way out of the scope of the week the
 * [view patterns (Advanced)](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314121737)
 
 ### Week 5
-* [When to use applicative and when to use `fmap` with `chain`?](https://github.com/fp-works/2019-winter-Haskell-school/pull/63#discussion_r322008858)
+* [When to use applicative and when to use `fmap` with `chain` (`bind` in Haskell)?](https://github.com/fp-works/2019-winter-Haskell-school/pull/63#discussion_r322008858)
