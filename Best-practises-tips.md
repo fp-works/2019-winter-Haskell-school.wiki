@@ -35,3 +35,5 @@ Week 2
 * [align list in multiple lines](https://github.com/fp-works/2019-winter-Haskell-school/pull/22#discussion_r314706510)
 
 * [view patterns (Advanced)](https://github.com/fp-works/2019-winter-Haskell-school/pull/18#discussion_r314121737)
+
+* [When to use applicative and when to use `fmap` with `chain`?](https://github.com/fp-works/2019-winter-Haskell-school/pull/63#discussion_r322008858)
