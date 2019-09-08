@@ -15,7 +15,7 @@ note: Tips marked (Advanced) means they are way out of the scope of the week the
 
 * [align exports](https://github.com/fp-works/2019-winter-Haskell-school/pull/7#discussion_r312690736)
 
-* [function application, function composition `(.)` and brackets](https://github.com/fp-works/2019-winter-Haskell-school/pull/7#discussion_r312691424)
+* [function application `$`, function composition `.` and brackets](https://github.com/fp-works/2019-winter-Haskell-school/pull/7#discussion_r312691424)
 
 * [`(.)` and `$`](https://github.com/fp-works/2019-winter-Haskell-school/pull/10#discussion_r312691706)
 
