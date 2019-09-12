@@ -10,4 +10,6 @@ $ cabal install hoogle
 stack install hoogle
 ```
 
+```
 :def hoogle \s -> return $ ":! hoogle --count=15 \"" ++ s ++ "\""
+```
