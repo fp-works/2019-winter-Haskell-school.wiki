@@ -8,8 +8,11 @@
 $ cabal install hoogle
 # Or
 stack install hoogle
+```
 
-hoogle generate
+```
+hoogle generate # for the first time
+hoogle fmap
 ```
 
 ```
