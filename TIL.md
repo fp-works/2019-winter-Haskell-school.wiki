@@ -8,6 +8,8 @@
 $ cabal install hoogle
 # Or
 stack install hoogle
+
+hoogle generate
 ```
 
 ```
