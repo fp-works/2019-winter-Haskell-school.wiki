@@ -1,3 +1,5 @@
 Welcome to the 2019-winter-Haskell-school wiki!
 
-# [Best practises tips](https://github.com/fp-works/2019-winter-Haskell-school/wiki/Best-Practises-Tips)
+# [Best practises tips](./Best-Practises-Tips)
+
+# [TIL)(./til)
